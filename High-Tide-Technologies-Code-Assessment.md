@@ -4,4 +4,4 @@ Your goal will be to implement a service that will estimate the _rate_ and _amou
 
 ### Table of Contents
 **Concepts**
-* Lift Stations
+* [Lift Stations](https://github.com/HighTideTechnologies/htt-interview/wiki/Lift-Stations)
