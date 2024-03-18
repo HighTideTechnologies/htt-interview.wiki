@@ -3,5 +3,5 @@ Welcome to the High Tide Technologies Code Assesment! The goal of this assessmen
 Your goal will be to implement a service that will estimate the _rate_ and _amount_ of liquid flowing out of a wastewater **lift station** given some known metrics and data points. Below you will find basic explanations of the real-world concepts involved and instructions to complete your task.
 
 ### Table of Contents
-1. Concepts
-  * Lift Stations
+**Concepts**
+* Lift Stations
